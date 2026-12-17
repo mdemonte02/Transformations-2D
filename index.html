@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transformations matricielles 2D</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Transformations matricielles 2D</h1>
+        <p>Visualisation de transformations géométriques</p>
+    </header>
+
+    <main>
+        <aside>
+            <section>
+                <h2>Polygone</h2>
+
+                <label for="points">Coordonnées des sommets (x y)</label>
+
+                <textarea id="points" rows="5">1 1
+3 1
+2 3</textarea>
+
+                <button id="create">Créer le polygone</button>
+            </section>
+
+            <section>
+                <h2>Transformation</h2>
+
+                <select id="transformation">
+                    <option value="scaleX">Échelle horizontale</option>
+                    <option value="scaleY">Échelle verticale</option>
+                    <option value="translation">Translation</option>
+                    <option value="symmetryX">Symétrie axe X</option>
+                    <option value="symmetryY">Symétrie axe Y</option>
+                    <option value="rotation90">Rotation 90°</option>
+                    <option value="rotation180">Rotation 180°</option>
+                    <option value="rotation270">Rotation 270°</option>
+                    <option value="homothety">Homothétie</option>
+                </select>
+
+                <div id="factor">
+                    <label for="k">Facteur k</label>
+                    <input type="number" id="k" value="2" step="any">
+                </div>
+
+                <div id="vector" hidden>
+                    <label for="a">Translation X</label>
+                    <input type="number" id="a" value="2" step="any">
+
+                    <label for="b">Translation Y</label>
+                    <input type="number" id="b" value="1" step="any">
+                </div>
+
+                <button id="apply">Appliquer</button>
+                <button id="reset" class="secondary">Réinitialiser</button>
+                <p id="message" role="status"></p>
+            </section>
+
+            <section>
+                <h2>Matrice composée</h2>
+                <div id="matrix"></div>
+            </section>
+
+            <section>
+                <h2>Historique</h2>
+                <ol id="history"></ol>
+            </section>
+        </aside>
+
+        <div class="visualisation">
+            <div class="legend">
+                <span class="original">Polygone original</span>
+                <span class="transformed">Polygone transformé</span>
+            </div>
+
+            <canvas id="canvas" width="700" height="700"></canvas>
+        </div>
+    </main>
+
+    <script src="matrix.js"></script>
+    <script src="canvas.js"></script>
+    <script src="app.js"></script>
+
+</body>
+</html>
