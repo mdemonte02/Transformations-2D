@@ -63,19 +63,19 @@ La réinitialisation utilise la matrice identité.
 
 Échelle horizontale de facteur 2, translation (1, 1) et rotation de 90°.
 
-![Triangle](screenshots/triangle.webp)
+![Triangle](screenshots/triangle.png)
 
 ### Quadrilatère avec deux transformations
 
 Homothétie de rapport 2 et symétrie par rapport à l'axe Y.
 
-![Quadrilatère](screenshots/quadrilatere.webp)
+![Quadrilatère](screenshots/Quadrilatère.png)
 
 ### Translation suivie d'une rotation
 
 Translation (2, 1) suivie d'une rotation de 90°.
 
-![Composition](screenshots/composition.webp)
+![Composition](screenshots/Composition.png)
 
 ## Tests
 
